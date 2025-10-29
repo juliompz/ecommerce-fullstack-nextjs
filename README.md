@@ -9,7 +9,7 @@ O app foi construído com **foco mobile-first**, garantindo uma experiência flu
 
 | Camada | Tecnologias |
 |--------|--------------|
-| **Frontend** | [Next.js 14](https://nextjs.org/) • React • Tailwind CSS • ShadCN/UI |
+| **Frontend** | [Next.js 15](https://nextjs.org/) • React 19 • Tailwind CSS • ShadCN/UI |
 | **Backend** | Route Handlers (App Router) • [Drizzle ORM](https://orm.drizzle.team/) • PostgreSQL |
 | **Autenticação** | [BetterAuth](https://better-auth.vercel.app/) com login via Google |
 | **Pagamentos** | [Stripe](https://stripe.com/) |
